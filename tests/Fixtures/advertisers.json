@@ -1,0 +1,13 @@
+{
+    "code": 0,
+    "message": "OK",
+    "request_id": "test-request-001",
+    "data": {
+        "list": [
+            {
+                "advertiser_id": "1800000000000000",
+                "advertiser_name": "Example advertiser"
+            }
+        ]
+    }
+}

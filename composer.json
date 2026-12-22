@@ -1,0 +1,47 @@
+{
+    "name": "besmartand-pro/tiktok-business-sdk",
+    "description": "Framework-independent PHP client for selected TikTok Marketing API v1.3 endpoints.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.4 <8.6",
+        "ext-json": "*",
+        "psr/http-client": "^1.0",
+        "psr/http-factory": "^1.1",
+        "psr/http-message": "^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5",
+        "phpstan/phpstan": "^2.4",
+        "squizlabs/php_codesniffer": "^4.0.4",
+        "slevomat/coding-standard": "^8.32",
+        "nyholm/psr7": "^1.8.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "BeSmartAndPro\\TikTokBusinessSdk\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "BeSmartAndPro\\TikTokBusinessSdk\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "lint": "find src tests -name \"*.php\" -print0 | xargs -0 -n1 php -l",
+        "cs": "phpcs",
+        "cs-fix": "phpcbf",
+        "stan": "phpstan analyse --memory-limit=512M",
+        "test": "phpunit",
+        "check": [
+            "@lint",
+            "@cs",
+            "@stan",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": false
+    }
+}

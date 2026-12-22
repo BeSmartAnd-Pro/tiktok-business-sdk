@@ -1,0 +1,19 @@
+{
+    "advertiser_id": "1800000000000000",
+    "campaign_id": "1800000000000001",
+    "adgroup_name": "Website visitors",
+    "budget": 50,
+    "budget_mode": "BUDGET_MODE_DAY",
+    "billing_event": "CPC",
+    "optimization_goal": "CLICK",
+    "pacing": "PACING_MODE_SMOOTH",
+    "schedule_type": "SCHEDULE_FROM_NOW",
+    "schedule_start_time": "2026-01-01 00:00:00",
+    "location_ids": [
+        "6252001"
+    ],
+    "promotion_type": "WEBSITE",
+    "placement_type": "PLACEMENT_TYPE_AUTOMATIC",
+    "bid_type": "BID_TYPE_NO_BID",
+    "operation_status": "DISABLE"
+}

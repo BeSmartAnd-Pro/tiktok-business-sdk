@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - php: '8.4'
+            dependencies: current
+          - php: '8.4'
+            dependencies: lowest
+          - php: '8.5'
+            dependencies: current
+    name: PHP ${{ matrix.php }} / ${{ matrix.dependencies }}
+    env:
+      COMPOSER_ROOT_VERSION: 0.1.0
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@5f1304b0609e3fa262f44beac993bd4bafd5ce26 # v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer:v2
+      - run: composer validate --strict
+      - name: Resolve current dependencies
+        if: matrix.dependencies == 'current'
+        run: composer update --no-install --prefer-dist --no-interaction --no-progress
+      - name: Resolve lowest dependencies
+        if: matrix.dependencies == 'lowest'
+        run: composer update --no-install --prefer-lowest --prefer-stable --no-interaction --no-progress
+      - run: composer install --prefer-dist --no-interaction --no-progress
+      - run: composer check
+      - run: composer audit

@@ -1,0 +1,21 @@
+{
+    "code": 0,
+    "message": "OK",
+    "request_id": "test-request-001",
+    "data": {
+        "list": [
+            {
+                "adgroup_id": "1800000000000002",
+                "adgroup_name": "Website visitors",
+                "campaign_id": "1800000000000001",
+                "operation_status": "DISABLE"
+            }
+        ],
+        "page_info": {
+            "page": 1,
+            "page_size": 100,
+            "total_number": 1,
+            "total_page": 1
+        }
+    }
+}

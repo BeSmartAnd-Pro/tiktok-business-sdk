@@ -1,0 +1,22 @@
+{
+    "code": 0,
+    "message": "OK",
+    "request_id": "test-request-001",
+    "data": {
+        "list": [
+            {
+                "ad_id": "1800000000000003",
+                "ad_name": "Video creative",
+                "adgroup_id": "1800000000000002",
+                "campaign_id": "1800000000000001",
+                "operation_status": "ENABLE"
+            }
+        ],
+        "page_info": {
+            "page": 1,
+            "page_size": 100,
+            "total_number": 1,
+            "total_page": 1
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "advertiser_id": "1800000000000000",
+    "adgroup_id": "1800000000000002",
+    "creatives": [
+        {
+            "ad_name": "Video creative",
+            "ad_format": "SINGLE_VIDEO",
+            "ad_text": "Visit our website",
+            "identity_type": "TT_USER",
+            "identity_id": "identity-id",
+            "landing_page_url": "https://example.com",
+            "call_to_action": "LEARN_MORE",
+            "video_id": "uploaded-video-id"
+        }
+    ]
+}

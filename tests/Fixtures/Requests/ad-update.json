@@ -1,0 +1,11 @@
+{
+    "advertiser_id": "1800000000000000",
+    "adgroup_id": "1800000000000002",
+    "patch_update": true,
+    "creatives": [
+        {
+            "ad_id": "1800000000000003",
+            "ad_name": "Renamed ad"
+        }
+    ]
+}

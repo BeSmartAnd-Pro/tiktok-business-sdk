@@ -1,0 +1,9 @@
+{
+    "code": 0,
+    "message": "OK",
+    "request_id": "test-request-001",
+    "data": {
+        "adgroup_id": "1800000000000002",
+        "advertiser_id": "1800000000000000"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "advertiser_id": "1800000000000000",
+    "campaign_name": "Traffic campaign",
+    "objective_type": "TRAFFIC",
+    "budget_mode": "BUDGET_MODE_TOTAL",
+    "budget": 500,
+    "operation_status": "DISABLE"
+}

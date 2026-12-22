@@ -1,0 +1,26 @@
+{
+    "code": 0,
+    "message": "OK",
+    "request_id": "test-request-001",
+    "data": {
+        "list": [
+            {
+                "dimensions": {
+                    "campaign_id": "1800000000000001",
+                    "stat_time_day": "2026-01-01"
+                },
+                "metrics": {
+                    "spend": "12.34",
+                    "impressions": "1000",
+                    "clicks": "42"
+                }
+            }
+        ],
+        "page_info": {
+            "page": 1,
+            "page_size": 100,
+            "total_number": 1,
+            "total_page": 1
+        }
+    }
+}
